@@ -57,6 +57,5 @@ app/src/main/java/com/example/sensors/
 1. Ouvrir Android Studio
 2. File → Open → sélectionner ce dossier `SensorsLab`
 3. Attendre la synchronisation Gradle
-4. Run sur un appareil physique (recommandé pour les capteurs réels)
+4. Run sur un appareil physique 
 
-> **Note :** Si un capteur est absent du dispositif ou de l'émulateur, une simulation automatique est activée (température, humidité, proximité, magnétique).
